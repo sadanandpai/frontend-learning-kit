@@ -269,8 +269,8 @@ This is a curated toolkit, not a rigid curriculum. While structured in a logical
 - 🎥&nbsp;&nbsp;[Namaste System Design](https://namastedev.com/learn/namaste-frontend-system-design) - Detailed breakdown of frontend system design principles
 - 🎥&nbsp;&nbsp;[Chakde System Design](https://www.youtube.com/watch?v=sV_4pOGosnU&list=PL4CFloQ4GGWICE0Tz6iXKfN3XWkXRlboU) - High-level frontend estimations and design
 - 🎥&nbsp;&nbsp;[Frontend System Design Course](https://alpha.learnersbucket.com/course-item?item-id=66e46d5466de7fee7de65890) - Structured course by LearnersBucket for cracking design rounds
-- 🎥&nbsp;&nbsp;[Codemia Frontend System Design](https://codemia.io/courses/frontend_system_design) - Course on components, rendering, state, caching & performance
 - 📗&nbsp;&nbsp;[Frontend Geek](https://www.frontendgeek.com/frontend-interview/system-design) - Collection of reading materials on system design principles
+- 📘&nbsp;&nbsp;[Codemia Frontend System Design](https://codemia.io/courses/frontend_system_design) - Course on components, rendering, state, caching & performance
 
 <br>
 
