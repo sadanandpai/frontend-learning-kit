@@ -264,6 +264,7 @@ This is a curated toolkit, not a rigid curriculum. While structured in a logical
 
 - 📁&nbsp;&nbsp;[Awesome Frontend System Design](https://github.com/greatfrontend/awesome-front-end-system-design) - Curated materials and resources for frontend system design
 - 📁&nbsp;&nbsp;[Frontend System Design](https://github.com/devkodeio/frontend-system-design) - A repository compiling essential concepts and examples
+- 📁&nbsp;&nbsp;[Frontend System Design Interview](https://github.com/design-gurus/frontend-system-design-interview) - Free guide with a five-step framework, concept pages, question walkthroughs, and cheat sheets
 - 🎥&nbsp;&nbsp;[Front-End Engineer](https://www.youtube.com/c/FrontEndEngineer) - YouTube channel deeply focused on frontend architecture
 - 🎥&nbsp;&nbsp;[Designing Scalable Frontend Systems](https://www.udemy.com/course/designing-scalable-frontend-systems/) - Complete guide to designing large-scale frontend solutions
 - 🎥&nbsp;&nbsp;[Namaste System Design](https://namastedev.com/learn/namaste-frontend-system-design) - Detailed breakdown of frontend system design principles
