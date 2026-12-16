@@ -330,6 +330,7 @@ This is a curated toolkit, not a rigid curriculum. While structured in a logical
 - 📗&nbsp;&nbsp;[Chrome DevTools](https://developer.chrome.com/docs/devtools/) - Official documentation for diagnosing web pages in Chrome
 - 📗&nbsp;&nbsp;[Firefox Developer Tools](https://developer.mozilla.org/en-US/docs/Tools) - Extensive tools and reference for Mozilla's Firefox browser
 - 🎥&nbsp;&nbsp;[Mastering Dev Tools](https://frontendmasters.com/courses/dev-tools-v4/) - Demystifies advanced browser debugging and performance profiling
+- 📁&nbsp;&nbsp;[Chrome Secret Menus](https://github.com/sparkyrider/chrome-secret-menus) - Guide to Chrome's hidden chrome:// pages and what each one is for
 
 <br>
 
